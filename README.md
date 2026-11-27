@@ -15,6 +15,7 @@ A collection of LeetCode questions
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aamit115/LeetCode_log/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aamit115/LeetCode_log/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0066-plus-one](https://github.com/aamit115/LeetCode_log/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aamit115/LeetCode_log/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/aamit115/LeetCode_log/tree/master/0136-single-number) |
 | [0643-maximum-average-subarray-i](https://github.com/aamit115/LeetCode_log/tree/master/0643-maximum-average-subarray-i) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/aamit115/LeetCode_log/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/aamit115/LeetCode_log/tree/master/0066-plus-one) |
 | [1486-xor-operation-in-an-array](https://github.com/aamit115/LeetCode_log/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/aamit115/LeetCode_log/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/aamit115/LeetCode_log/tree/master/2235-add-two-integers) |
