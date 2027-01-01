@@ -18,6 +18,7 @@ A collection of LeetCode questions
 | [0066-plus-one](https://github.com/aamit115/LeetCode_log/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aamit115/LeetCode_log/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/aamit115/LeetCode_log/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/aamit115/LeetCode_log/tree/master/0217-contains-duplicate) |
 | [0643-maximum-average-subarray-i](https://github.com/aamit115/LeetCode_log/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/aamit115/LeetCode_log/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/aamit115/LeetCode_log/tree/master/0977-squares-of-a-sorted-array) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/aamit115/LeetCode_log/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/aamit115/LeetCode_log/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aamit115/LeetCode_log/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## String
@@ -119,6 +121,7 @@ A collection of LeetCode questions
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/aamit115/LeetCode_log/tree/master/0217-contains-duplicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/aamit115/LeetCode_log/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
