@@ -19,6 +19,7 @@ A collection of LeetCode questions
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aamit115/LeetCode_log/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/aamit115/LeetCode_log/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/aamit115/LeetCode_log/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/aamit115/LeetCode_log/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/aamit115/LeetCode_log/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/aamit115/LeetCode_log/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/aamit115/LeetCode_log/tree/master/0977-squares-of-a-sorted-array) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aamit115/LeetCode_log/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0283-move-zeroes](https://github.com/aamit115/LeetCode_log/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/aamit115/LeetCode_log/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
